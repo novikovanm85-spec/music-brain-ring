@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Музыкальный Брейн-Ринг | Однодневная программа</title>
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (иконки) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0c12;
+            color: #eef2ff;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* Градиентные акценты */
+        .gradient-text {
+            background: linear-gradient(135deg, #ffb347, #ff6b6b, #c084fc);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: 800;
+        }
+
+        .bg-gradient-accent {
+            background: linear-gradient(145deg, #1e1a2f 0%, #0f0c1a 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #0a0c12;
+            font-weight: 700;
+            padding: 14px 36px;
+            border-radius: 60px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .btn-primary {
+            background: linear-gradient(95deg, #ffb347, #ff6b6b);
+            color: white;
+            box-shadow: 0 10px 25px -5px rgba(255,107,107,0.4);
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 30px -8px rgba(255,107,107,0.6);
+        }
+
+        .btn-outline-light {
+            background: transparent;
+            border: 1.5px solid rgba(255,255,255,0.4);
+            color: white;
+        }
+
+        .btn-outline-light:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: white;
+        }
+
+        /* Карточки */
+        .card {
+            background: rgba(20, 22, 36, 0.7);
+            backdrop-filter: blur(2px);
+            border-radius: 32px;
+            padding: 28px;
+            border: 1px solid rgba(255,255,255,0.08);
+            transition: all 0.25s;
+        }
+
+        .card:hover {
+            border-color: rgba(255,107,107,0.4);
+            background: rgba(25, 28, 45, 0.8);
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+        }
+        .time-badge {
+            min-width: 100px;
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: #ffb347;
+        }
+        .timeline-desc {
+            flex: 1;
+        }
+
+        /* Сетки */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 28px;
+        }
+
+        /* Форма */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        input, select {
+            width: 100%;
+            padding: 16px 20px;
+            background: #11131f;
+            border: 1px solid #2a2e45;
+            border-radius: 28px;
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #ff6b6b;
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            color: #7a7f9e;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.4rem; }
+            h2 { font-size: 1.9rem; }
+            section { padding: 60px 0; }
+            .timeline-item { flex-direction: column; gap: 8px; }
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero / Главная секция -->
+<section class="hero" style="padding-top: 0;">
+    <div class="container">
+        <div style="max-width: 700px;">
+            <span style="background: rgba(255,107,107,0.2); padding: 6px 14px; border-radius: 100px; font-size: 0.85rem; font-weight: 600;">🎵 Однодневный ивент · 18+</span>
+            <h1 style="margin: 24px 0 20px;">
+                Музыкальный <span class="gradient-text">Брейн-Ринг</span>
+            </h1>
+            <p style="font-size: 1.25rem; color: #cbd5e6; margin-bottom: 32px;">
+                Интеллектуальная битва меломанов и знатоков. Проверь свою эрудицию, услышь редкие треки, выиграй призы и стань лучшей командой.
+            </p>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <a href="#register" class="btn btn-primary">🚀 Занять место</a>
+                <a href="#program" class="btn btn-outline-light">📖 Программа дня</a>
+            </div>
+            <div style="margin-top: 48px; display: flex; gap: 32px; flex-wrap: wrap;">
+                <div><i class="fas fa-calendar-alt" style="color: #ffb347;"></i> <strong>15 мая 2026</strong><br>суббота, 12:00 – 22:00</div>
+                <div><i class="fas fa-map-marker-alt" style="color: #ffb347;"></i> <strong>Москва, Loft Hall</strong><br>м. Курская</div>
+                <div><i class="fas fa-users" style="color: #ffb347;"></i> <strong>Команды до 6 чел.</strong><br>или собери сам</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- О формате -->
+<section>
+    <div class="container">
+        <div class="grid-2" style="align-items: center;">
+            <div>
+                <span style="font-size: 3rem;">🎤⚡</span>
+                <h2>Что такое <br><span class="gradient-text">Music Brain Ring?</span></h2>
+                <p style="margin: 20px 0; font-size: 1.1rem;">Брейн-ринг — это командная игра на скорость и знания. Ведущий задаёт вопрос, звучат фрагменты песен, показываются клипы. Команда, которая первой нажимает на кнопку, даёт ответ. Битва идёт до 6 побед.</p>
+                <ul style="list-style: none; margin-top: 20px;">
+                    <li style="margin-bottom: 12px;"><i class="fas fa-check-circle" style="color: #ffb347; margin-right: 12px;"></i> 5 туров: от классики рока до поп-хитов 2020-х</li>
+                    <li style="margin-bottom: 12px;"><i class="fas fa-check-circle" style="color: #ffb347; margin-right: 12px;"></i> Кавер-вопросы, аудио-загадки и битвы капитанов</li>
+                    <li style="margin-bottom: 12px;"><i class="fas fa-check-circle" style="color: #ffb347; margin-right: 12px;"></i> Фановая зона и розыгрыш призов среди зрителей</li>
+                </ul>
+            </div>
+            <div class="card">
+                <i class="fas fa-head-side-headphones" style="font-size: 2.5rem; color: #ff6b6b;"></i>
+                <h3 style="margin-top: 16px;">Для кого?</h3>
+                <p>Для музыкантов, аудиофилов, клипмейкеров и всех, кто чувствует ритм. Не нужно профессионального образования — только любовь к музыке и быстрая реакция.</p>
+                <hr style="margin: 20px 0; border-color: #2a2e45;">
+                <p><i class="fas fa-trophy"></i> Главный приз — студийная запись демо-трека и наушники Audio-Technica.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Таймлайн программы -->
+<section id="program" style="background: radial-gradient(circle at 10% 30%, #11131f, #090b12);">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2>Расписание <span class="gradient-text">одного дня</span></h2>
+            <p>Интенсивная программа с перерывами на нетворкинг и заряд музыкой</p>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div class="timeline-item">
+                <div class="time-badge">12:00</div>
+                <div class="timeline-desc"><strong>Сбор команд & Sound-check</strong><br>Регистрация, капитанская жеребьёвка, проверка кнопок.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-badge">13:00</div>
+                <div class="timeline-desc"><strong>Групповой этап</strong><br>3 раунда по 10 вопросов: “Угадай по басу”, “История хита”, “Клип-мозаика”.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-badge">15:30</div>
+                <div class="timeline-desc"><strong>Музыкальный фуршет / кофе-брейк</strong><br>Обсуждение стратегий, живая dj-сет от резидента.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-badge">16:45</div>
+                <div class="timeline-desc"><strong>Плей-офф: полуфиналы + финал</strong><br>Напряжённые баттлы, вопросы на реакцию и кавер-версии.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-badge">19:30</div>
+                <div class="timeline-desc"><strong>Супер-игра: Блиц для зрителей</strong><br>Любой может выиграть мерч и билеты на концерты.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="time-badge">20:30</div>
+                <div class="timeline-desc"><strong>Церемония награждения & Afterparty</strong><br>Фотосессия, открытый микрофон, розыгрыш подарков.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Правила и преимущества -->
+<section>
+    <div class="container">
+        <h2 style="text-align: center;">Почему стоит <span class="gradient-text">участвовать?</span></h2>
+        <div class="grid-3" style="margin-top: 48px;">
+            <div class="card">
+                <i class="fas fa-brain" style="font-size: 2.2rem;"></i>
+                <h3>Эрудиция на сцене</h3>
+                <p>Вы узнаете сотню неизвестных фактов о любимых исполнителях и проверите свою насмотренность.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-guitar" style="font-size: 2.2rem;"></i>
+                <h3>Живое комьюнити</h3>
+                <p>Познакомьтесь с организаторами фестивалей, саунд-продюсерами и просто классными ребятами.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-gem" style="font-size: 2.2rem;"></i>
+                <h3>Крутые призы</h3>
+                <p>Сертификаты в музыкальные магазины, винил, подписки на стриминг и профессиональный мерч.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Регистрация (форма + правила) -->
+<section id="register">
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>Регистрация <span class="gradient-text">команды</span></h2>
+                <p>Стоимость участия — 1500₽ с человека. Включено: кофе-брейк, раздаточные материалы, фото/видео и подарок каждому игроку.</p>
+                <div style="margin: 30px 0;">
+                    <div style="display: flex; gap: 16px; margin-bottom: 20px;">
+                        <i class="fas fa-users" style="font-size: 1.8rem;"></i>
+                        <div><strong>Количество мест ограничено</strong><br>Максимум 14 команд — успейте забронировать стол.</div>
+                    </div>
+                    <div style="display: flex; gap: 16px;">
+                        <i class="fas fa-envelope" style="font-size: 1.8rem;"></i>
+                        <div><strong>После отправки формы</strong><br>Мы свяжемся для подтверждения и отправим реквизиты.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>📝 Заявка на брейн-ринг</h3>
+                <form id="signupForm">
+                    <div class="form-group">
+                        <input type="text" id="teamName" placeholder="Название команды" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="captain" placeholder="Имя капитана" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email для связи" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="members">
+                            <option value="4">4 участника</option>
+                            <option value="5" selected>5 участников</option>
+                            <option value="6">6 участников</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center;">Отправить заявку</button>
+                    <p style="font-size: 0.75rem; margin-top: 15px; text-align: center;">Нажимая кнопку, вы соглашаетесь с правилами мероприятия. После отправки придёт подтверждение.</p>
+                </form>
+                <div id="formMessage" style="margin-top: 20px; text-align: center; color: #ffb347;"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ / частые вопросы -->
+<section style="border-bottom: none;">
+    <div class="container">
+        <h2 style="text-align: center;">Остались вопросы?</h2>
+        <div class="grid-2" style="margin-top: 40px;">
+            <div>
+                <h3><i class="fas fa-question-circle"></i> Можно ли прийти без команды?</h3>
+                <p>Да, мы поможем собрать сборную команду из таких же игроков прямо перед стартом.</p>
+            </div>
+            <div>
+                <h3><i class="fas fa-music"></i> Какой музыкальный жанр преобладает?</h3>
+                <p>Рок, поп, электроника, хип-хоп, саундтреки — микс от 60-х до нынешних чартов.</p>
+            </div>
+            <div>
+                <h3><i class="fas fa-ticket-alt"></i> Будут ли билеты на входе?</h3>
+                <p>Можно зарегистрироваться онлайн или оплатить на месте, но лучше бронировать заранее.</p>
+            </div>
+            <div>
+                <h3><i class="fas fa-video"></i> Будет ли трансляция?</h3>
+                <p>Запишем яркие моменты и выложим в группу VK, каждый участник получит ссылку.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>🎧 Музыкальный брейн-ринг — однодневный фестиваль ума и звука | Москва, 2026</p>
+        <p style="margin-top: 12px;">Организатор: MusicBrainRing Team | <i class="fab fa-telegram"></i> @musicbrain_bot | По вопросам партнёрства: hello@brainring.music</p>
+    </div>
+</footer>
+
+<script>
+    // Обработка формы (демонстрационная — показывает уведомление, не отправляет реально)
+    const form = document.getElementById('signupForm');
+    const messageDiv = document.getElementById('formMessage');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const team = document.getElementById('teamName').value.trim();
+        const captain = document.getElementById('captain').value.trim();
+        const email = document.getElementById('email').value.trim();
+        if (!team || !captain || !email) {
+            messageDiv.innerHTML = '❌ Заполните все поля, пожалуйста.';
+            return;
+        }
+        messageDiv.innerHTML = `✅ Спасибо, ${captain}! Заявка "${team}" принята. Мы вышлем подтверждение на ${email} в течение 12 часов.`;
+        form.reset();
+        // При желании можно дописать реальную отправку на Google Forms / через fetch на бэкенд
+    });
+</script>
+</body>
+</html>
